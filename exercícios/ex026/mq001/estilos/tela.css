@@ -1,0 +1,59 @@
+@charset "UTF-8";
+
+/*estilo para telas*/
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+}
+
+header {
+    background-color: rgb(163, 163, 163);
+}
+
+header > h1 {
+    text-align: center;
+    padding: 10px;
+
+}
+
+header > ul {
+    list-style-type: none;
+    background-color: black;
+}
+
+menu ul {
+    background-color: gray;
+}
+
+header menu li {
+    display: inline-block;
+    padding: 10px;
+    background-color: rgb(61, 61, 61);
+    color: white;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+header menu li:hover {
+    background-color: rgb(99, 99, 99);
+    transition: .4s;
+}
+
+main {
+    width: 600px;
+    display: block;
+    margin: auto;
+    background-color: rgb(231, 231, 231);
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.342);
+    padding: 5px;
+}
+
+main h2 {
+    padding: 2px 0px;
+}
