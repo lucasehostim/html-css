@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+/* Todas as demais mídias */
+
+/* Typical Device Breakpoints
+
+2022(data de gravação do vídeo):
+
+pequenas telas: até 600px
+Celular: de 600px até 768px
+Tablet: 768px até 992px
+Desktop: 992px até 1200px
+grandes telas: acima de 1200px
+TV:
+
+2026(data atual):
+pequenas telas até 640px
+Celular: 640px até 768px
+Tablet: 768px até 1024px
+Desktop: 1024px até 1280px
+Monitores grandes e TV: 1280px para cima 
+
+*/
+
+
+@media print {
+    img#celular {
+        display: none;
+    }
+
+    img#impressora {
+        display: block;
+    }
+
+    * {
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    main {
+        width: 90vw;
+        border: 1px solid black;
+        text-align: center;
+    }
+
+    main::after {
+        content: 'Site adaptado para impressão';
+        text-decoration: overline;
+    }
+
+    main h1 {
+        text-shadow: none;
+        color: black;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    img#celular {
+        display: none;
+    }
+
+    img#tablet {
+        display: block;
+    }
+
+    body {
+        background-image: url(../imagens/back-tablet.jpg);
+    }
+}
+
+
+@media screen and (min-width: 1024px) and (max-width:1280px) {
+    img#celular {
+        display: none
+    }
+    
+    img#computador {
+        display: block
+    }
+
+    body {
+        background-image: url(../imagens/back-pc.jpg);
+    }
+}
+
+@media screen and (min-width:1280px) {
+    img#celular {
+        display: none;
+    }
+
+    img#tv {
+        display: block
+    }
+
+    body {
+        background-image: url(../imagens/back-tv.jpg);
+    }
+    
+}
