@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Meu site</h1>
+        <span id="hamburger" class="material-symbols-outlined" onclick="clickMenu()">
+            menu
+        </span>
+        <menu id="itens">
+            <ul>
+                <li><a href="#">Opção 1</a></li>
+                <li><a href="#">Opção 2</a></li>
+                <li><a href="#">Opção 3</a></li>
+                <li><a href="#">Opção 4</a></li>
+                <li><a href="#">Opção 5</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main id="colorir">
+        <article>
+            <h2 onclick="mudacor()">Testando Media Queries</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam recusandae consequuntur sint dolore temporibus deleniti vel voluptates ipsa at dignissimos, mollitia autem ratione aperiam, dolor rem possimus. Vel, consequatur est? Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam ab quis suscipit debitis ex? Cum sunt voluptate hic officiis autem error provident odio harum, quidem, doloribus laborum, porro labore sint!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo eum, rem, praesentium aut dolore laboriosam harum deserunt recusandae cum rerum quis fuga, accusantium saepe ducimus culpa? Qui neque laboriosam doloremque.</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam recusandae consequuntur sint dolore temporibus deleniti vel voluptates ipsa at dignissimos, mollitia autem ratione aperiam, dolor rem possimus. Vel, consequatur est? Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam ab quis suscipit debitis ex? Cum sunt voluptate hic officiis autem error provident odio harum, quidem, doloribus laborum, porro labore sint!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo eum, rem, praesentium aut dolore laboriosam harum deserunt recusandae cum rerum quis fuga, accusantium saepe ducimus culpa? Qui neque laboriosam doloremque.</p>
+        </article>
+    </main>
+    <script>
+        function clickMenu() {
+            if (itens.style.display == 'none'){
+                itens.style.display = 'block'
+            }
+                
+            else {
+                itens.style.display = 'none'
+            }       
+        }
+    </script>
+</body>
+</html>
